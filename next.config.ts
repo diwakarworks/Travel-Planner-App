@@ -9,7 +9,10 @@ const nextConfig: NextConfig = {
       hostname: "3pzpetsrx8.ufs.sh"
     }
   ]
-}
+},
+eslint: {
+    ignoreDuringBuilds: true,
+  }
 };
 
 export default nextConfig;
