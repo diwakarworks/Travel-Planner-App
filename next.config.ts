@@ -7,6 +7,9 @@ const nextConfig: NextConfig = {
     remotePatterns:[
     {
       hostname: "3pzpetsrx8.ufs.sh"
+    },
+    {
+        hostname: "www.hdwallpapers.in"
     }
   ]
 },
