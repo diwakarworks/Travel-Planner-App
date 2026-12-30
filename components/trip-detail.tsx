@@ -53,9 +53,9 @@ export default function TripDetailClient({ trip }: TripDetailClientProps) {
         </div>
         <div className="mt-4 md:mt-0">
           <Link href={`/trips/${trip.id}/itinerary/new`}>
-            <Button>
+            <Button className="cursor-pointer">
               {" "}
-              <Plus className="mr-2 h-5 w-5" /> Add Location
+              <Plus className="mr-2 h-5  w-5" /> Add Location
             </Button>
           </Link>
         </div>
@@ -114,9 +114,9 @@ export default function TripDetailClient({ trip }: TripDetailClientProps) {
                 <div className="text-center p-4">
                   <p>Add locations to see them on the map.</p>
                   <Link href={`/trips/${trip.id}/itinerary/new`}>
-                    <Button>
+                    <Button className="cursor-pointer">
                       {" "}
-                      <Plus className="mr-2 h-5 w-5" /> Add Location
+                      <Plus className="mr-2 h-5  w-5" /> Add Location
                     </Button>
                   </Link>
                 </div>
@@ -139,9 +139,9 @@ export default function TripDetailClient({ trip }: TripDetailClientProps) {
               <div className="text-center p-4">
                 <p>Add locations to see them on the itinerary.</p>
                 <Link href={`/trips/${trip.id}/itinerary/new`}>
-                  <Button>
+                  <Button className="cursor-pointer">
                     {" "}
-                    <Plus className="mr-2 h-5 w-5" /> Add Location
+                    <Plus className="mr-2 h-5 cursor-pointer w-5" /> Add Location
                   </Button>
                 </Link>
               </div>
@@ -158,7 +158,7 @@ export default function TripDetailClient({ trip }: TripDetailClientProps) {
               <div className="text-center p-4">
                 <p>Add locations to see them on the map.</p>
                 <Link href={`/trips/${trip.id}/itinerary/new`}>
-                  <Button>
+                  <Button className="cursor-pointer">
                     {" "}
                     <Plus className="mr-2 h-5 w-5" /> Add Location
                   </Button>
@@ -168,9 +168,9 @@ export default function TripDetailClient({ trip }: TripDetailClientProps) {
           </TabsContent>
         </Tabs>
       </div>
-      <div className="text-center">
+      <div className="text-center ">
         <Link href={`/trips`}>
-          <Button> Back to Trips</Button>
+          <Button className="cursor-pointer"> Back to Trips</Button>
         </Link>
       </div>
     </div>

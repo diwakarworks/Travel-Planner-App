@@ -25,7 +25,7 @@ export default async function LandingPage() {
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <AuthButton
                   isLoggedIn={isLoggedIn}
-                  className="w-full sm:w-auto bg-black text-white hover:bg-gray-800 px-6 py-3 rounded-lg transition-colors duration-200 flex items-center justify-center"
+                  className="w-full cursor-pointer sm:w-auto bg-black text-white hover:bg-gray-800 px-6 py-3 rounded-lg transition-colors duration-200 flex items-center justify-center"
                 >
                   {isLoggedIn ? (
                     "Check it Out"
@@ -127,7 +127,7 @@ export default async function LandingPage() {
             </p>
             <AuthButton
               isLoggedIn={isLoggedIn}
-              className="inline-block bg-white text-gray-800 hover:bg-blue-50 px-6 py-3 rounded-lg transition-colors duration-200"
+              className="inline-block bg-white cursor-pointer text-gray-800 hover:bg-blue-50 px-6 py-3 rounded-lg transition-colors duration-200"
             >
               {isLoggedIn ? "Check it out" : "Sign Up Now"}
             </AuthButton>

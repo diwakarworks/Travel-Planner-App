@@ -42,7 +42,7 @@ export default async function TripsPage() {
       <div className="flex items-center justify-between">
         <h1 className="text-3xl font-bold tracking-tight"> Dashboard</h1>
         <Link href="/trips/new">
-          <Button>New Trip</Button>
+          <Button className="cursor-pointer">New Trip</Button>
         </Link>
       </div>
 
